@@ -172,7 +172,17 @@ http://127.0.0.1:8000/api/v1
 
 Endpoint aset memerlukan autentikasi menggunakan Bearer Token dari Laravel Sanctum.
 
-## Pengujian
+### Hasil Pengujian Otomatis
+
+Pengujian fitur yang telah dilakukan mencakup:
+
+1. Halaman login dapat diakses.
+2. Admin dapat mengakses dashboard.
+3. Peminjam tidak dapat mengakses dashboard admin.
+4. Halaman daftar aset memerlukan login.
+5. Admin dapat melihat daftar aset.
+
+Hasil pengujian terakhir: 5 tests passed (6 assertions).
 
 Pengujian aplikasi dilakukan menggunakan:
 
