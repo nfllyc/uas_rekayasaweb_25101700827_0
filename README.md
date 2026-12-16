@@ -57,6 +57,7 @@ AsetKampus merupakan aplikasi berbasis web yang dikembangkan menggunakan Laravel
 - Pengujian API menggunakan Postman.
 
 ## Struktur Database
+Struktur database dirancang untuk menghubungkan data pengguna, kategori aset, lokasi, inventaris aset, transaksi peminjaman, dan riwayat perawatan melalui relasi antartabel.
 
 Database menggunakan MySQL dengan tabel utama:
 
