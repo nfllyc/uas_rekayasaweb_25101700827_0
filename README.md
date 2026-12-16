@@ -144,6 +144,7 @@ Database menggunakan MySQL dengan tabel utama:
     ```
 
 ## Akun Demo
+Aplikasi menyediakan dua jenis pengguna dengan hak akses yang berbeda, yaitu Admin untuk mengelola data inventaris dan Peminjam untuk mengajukan peminjaman aset.
 
 Akun berikut merupakan akun pengujian yang dibuat melalui database seeder.
 
